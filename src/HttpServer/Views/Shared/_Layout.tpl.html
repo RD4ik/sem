@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <title>@{Title}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/static/css/site.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a href="/" class="logo">TourismSite</a>
+        <nav class="header-nav">
+          <a href="/">Поиск туров</a>
+          <a href="/admin">Админка</a>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      @RenderBody()
+    </main>
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>© 2011–2025 Wintega (учебный проект)</span>
+      </div>
+    </footer>
+    <script src="/static/js/main.js"></script>
+  </body>
+</html>

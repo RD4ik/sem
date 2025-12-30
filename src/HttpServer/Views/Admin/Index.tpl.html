@@ -1,0 +1,31 @@
+<h1>Админка</h1>
+
+<a href="/admin/create">+ Новый тур</a>
+<a href="/admin/login">Выйти</a>
+
+<hr>
+
+<table border="1" cellpadding="6">
+<tr>
+  <th>ID</th>
+  <th>Название</th>
+  <th>Цена</th>
+  <th>Город</th>
+  <th>Питание</th>
+  <th>Действия</th>
+</tr>
+
+@foreach tour in Tours
+<tr>
+  <td>@{tour.Id}</td>
+  <td>@{tour.Title}</td>
+  <td>@{tour.Price}</td>
+  <td>@{tour.City.Name}</td>
+  <td>@{tour.MealType}</td>
+  <td>
+    <a href="/admin/edit?id=@{tour.Id}">✏</a>
+    <a href="/admin/delete?id=@{tour.Id}" onclick="return confirm('Удалить?')">❌</a>
+  </td>
+</tr>
+@endforeach
+</table>

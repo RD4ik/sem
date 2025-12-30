@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Редактирование тура</title>
+  <link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+
+<h2>Редактировать тур</h2>
+
+<form method="post" action="/admin/edit" class="admin-form">
+
+  <input type="hidden" name="id" value="@{Tour.Id}">
+
+  <label>
+    Название
+    <input name="title" value="@{Tour.Title}" required>
+  </label>
+
+  <label>
+    Описание
+    <textarea name="description" required>@{Tour.Description}</textarea>
+  </label>
+
+  <div class="form-row">
+    <label>
+      Цена
+      <input name="price" type="number" value="@{Tour.Price}" required>
+    </label>
+
+    <label>
+      Звёзды
+      <input name="stars" type="number" min="1" max="5" value="@{Tour.Stars}" required>
+    </label>
+
+    <label>
+      Рейтинг
+      <input name="rating" type="number" step="0.1" value="@{Tour.Rating}" required>
+    </label>
+  </div>
+
+  <label>
+    Город
+    <select name="cityId" required>
+      @foreach city in Cities
+        <option value="@{city.Id}" @if city.Id == Tour.CityId selected @endif>
+          @{city.Name}
+        </option>
+      @endforeach
+    </select>
+  </label>
+
+  <!-- Питание -->
+  <label>
+    Питание
+    <select name="mealId" required>
+      <option value="1" @if Tour.MealId == 1 selected @endif>Без питания</option>
+      <option value="2" @if Tour.MealId == 2 selected @endif>Завтрак</option>
+      <option value="3" @if Tour.MealId == 3 selected @endif>Полупансион</option>
+      <option value="4" @if Tour.MealId == 4 selected @endif>Все включено</option>
+      <option value="5" @if Tour.MealId == 5 selected @endif>Ультра все включено</option>
+    </select>
+  </label>
+
+  <!-- Тип отдыха -->
+  <label>
+    Тип отдыха
+    <select name="type" required>
+      <option value="">— Выберите —</option>
+      <option value="пляжные" @if Tour.Type == "пляжные" selected @endif>Пляжные</option>
+      <option value="горящие" @if Tour.Type == "горящие" selected @endif>Горящие</option>
+      <option value="недорогие" @if Tour.Type == "недорогие" selected @endif>Недорогие туры</option>
+      <option value="новогодние" @if Tour.Type == "новогодние" selected @endif>Новогодние</option>
+      <option value="с детьми" @if Tour.Type == "с детьми" selected @endif>С детьми</option>
+      <option value="горнолыжные" @if Tour.Type == "горнолыжные" selected @endif>Горнолыжные</option>
+      <option value="зимние" @if Tour.Type == "зимние" selected @endif>Зимние каникулы</option>
+      <option value="премиум" @if Tour.Type == "премиум" selected @endif>Премиум туры</option>
+      <option value="свадебные" @if Tour.Type == "свадебные" selected @endif>Свадебные</option>
+    </select>
+  </label>
+
+  <!-- Туроператор -->
+  <label>
+    Туроператор
+    <select name="operator" required>
+      <option value="">— Выберите —</option>
+      <option value="OneTouch&amp;Travel" @if Tour.Operator == "OneTouch&amp;Travel" selected @endif>OneTouch&amp;Travel</option>
+      <option value="Anex" @if Tour.Operator == "Anex" selected @endif>Anex</option>
+      <option value="Biblio Globus" @if Tour.Operator == "Biblio Globus" selected @endif>Biblio Globus</option>
+      <option value="Coral Travel" @if Tour.Operator == "Coral Travel" selected @endif>Coral Travel</option>
+      <option value="ICS Travel Group" @if Tour.Operator == "ICS Travel Group" selected @endif>ICS Travel Group</option>
+      <option value="Pegas Touristik" @if Tour.Operator == "Pegas Touristik" selected @endif>Pegas Touristik</option>
+      <option value="ART-TOUR" @if Tour.Operator == "ART-TOUR" selected @endif>ART-TOUR</option>
+      <option value="Sunmar" @if Tour.Operator == "Sunmar" selected @endif>Sunmar</option>
+      <option value="FUN&amp;SUN" @if Tour.Operator == "FUN&amp;SUN" selected @endif>FUN&amp;SUN</option>
+      <option value="LOTI" @if Tour.Operator == "LOTI" selected @endif>LOTI</option>
+      <option value="Intourist" @if Tour.Operator == "Intourist" selected @endif>Intourist</option>
+    </select>
+  </label>
+
+  <label>
+    Изображения (URL через запятую)
+    <input name="images" value="@{Tour.ImagesRaw}" required>
+  </label>
+
+  <div class="form-row">
+    <label>
+      Дата начала
+      <input name="start" type="date" value="@{Tour.StartDate}" required>
+    </label>
+
+    <label>
+      Дата окончания
+      <input name="end" type="date" value="@{Tour.EndDate}" required>
+    </label>
+  </div>
+
+  <button class="btn-primary">Сохранить</button>
+
+</form>
+
+<a href="/admin" class="back-link">← Назад</a>
+
+</body>
+</html>

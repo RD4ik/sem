@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Создание тура</title>
+  <link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+
+<h2>Создание тура</h2>
+
+<form method="post" action="/admin/create" class="admin-form">
+
+  <label>
+    Название
+    <input name="title" required>
+  </label>
+
+  <label>
+    Описание
+    <textarea name="description" required></textarea>
+  </label>
+
+  <label>
+    Цена
+    <input name="price" type="number" required>
+  </label>
+
+  <label>
+    Звезды
+    <input name="stars" type="number" min="1" max="5" required>
+  </label>
+
+  <label>
+    Рейтинг
+    <input name="rating" type="number" step="0.1" required>
+  </label>
+
+  <label>
+    Город
+    <select name="cityId" required>
+      @foreach city in Cities
+        <option value="@{city.Id}">@{city.Name}</option>
+      @endforeach
+    </select>
+  </label>
+
+  <!-- ДОБАВЛЕНО: Питание -->
+  <label>
+    Питание
+    <select name="mealId" required>
+      <option value="1">Без питания</option>
+      <option value="2">Завтрак</option>
+      <option value="3">Полупансион</option>
+      <option value="4">Все включено</option>
+      <option value="5">Ультра все включено</option>
+    </select>
+  </label>
+
+  <!-- ДОБАВЛЕНО: Тип отдыха (как в фильтрах) -->
+  <label>
+    Тип отдыха
+    <select name="type" required>
+      <option value="">— Выберите —</option>
+      <option value="пляжные">Пляжные</option>
+      <option value="горящие">Горящие</option>
+      <option value="недорогие">Недорогие туры</option>
+      <option value="новогодние">Новогодние</option>
+      <option value="с детьми">С детьми</option>
+      <option value="горнолыжные">Горнолыжные</option>
+      <option value="зимние">Зимние каникулы</option>
+      <option value="премиум">Премиум туры</option>
+      <option value="свадебные">Свадебные</option>
+    </select>
+  </label>
+
+  <!-- ДОБАВЛЕНО: Туроператор (как в фильтрах) -->
+  <label>
+    Туроператор
+    <select name="operator" required>
+      <option value="">— Выберите —</option>
+      <option value="OneTouch&amp;Travel">OneTouch&amp;Travel</option>
+      <option value="Anex">Anex</option>
+      <option value="Biblio Globus">Biblio Globus</option>
+      <option value="Coral Travel">Coral Travel</option>
+      <option value="ICS Travel Group">ICS Travel Group</option>
+      <option value="Pegas Touristik">Pegas Touristik</option>
+      <option value="ART-TOUR">ART-TOUR</option>
+      <option value="Sunmar">Sunmar</option>
+      <option value="FUN&amp;SUN">FUN&amp;SUN</option>
+      <option value="LOTI">LOTI</option>
+      <option value="Intourist">Intourist</option>
+    </select>
+  </label>
+
+  <label>
+    Картинки (через запятую)
+    <input name="images" required>
+  </label>
+
+  <label>
+    Дата начала
+    <input type="date" name="start" required>
+  </label>
+
+  <label>
+    Дата окончания
+    <input type="date" name="end" required>
+  </label>
+
+  <button>Сохранить</button>
+</form>
+
+</body>
+</html>

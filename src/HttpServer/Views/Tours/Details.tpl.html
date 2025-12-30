@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@{Tour.Title}</title>
+
+  <link rel="stylesheet" href="/static/css/details.css">
+</head>
+<body>
+
+<main class="main-content">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="/">Главная</a> /
+      <a href="/">Туры</a> /
+      <span>@{Tour.Title}</span>
+    </div>
+
+    <h1 class="details-title">
+      @{Tour.Title}
+    </h1>
+
+    <div class="details-top">
+      <div class="details-image">
+        <img src="@{Tour.Image1}" alt="@{Tour.Title}">
+      </div>
+
+      <div class="details-info">
+
+        <div class="details-rating">
+          <span class="rating-score">@{Tour.Rating}</span>
+          <span class="rating-stars">
+            ★★★☆☆
+          </span>
+        </div>
+
+        <p class="details-location">
+          @{Tour.City.Name}
+        </p>
+
+        <ul class="details-params">
+          <li><strong>Тип отдыха:</strong> @{Tour.Type}</li>
+          <li><strong>Туроператор:</strong> @{Tour.Operator}</li>
+          <li><strong>Питание:</strong> @{Tour.MealType}</li>
+          <li><strong>Звёздность:</strong> @{Tour.Stars} ★</li>
+          <li><strong>Длительность:</strong> @{Tour.Nights} ночей</li>
+          <li><strong>Даты:</strong> @{Tour.StartDate} — @{Tour.EndDate}</li>
+        </ul>
+
+        <div class="details-price">
+          от <span>@{Tour.Price}</span> ₽
+        </div>
+
+        <button class="details-book-btn">
+          Забронировать тур
+        </button>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+</body>
+</html>

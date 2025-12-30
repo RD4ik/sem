@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Туры в Турцию — Новый год 2026</title>
+
+    <link rel="stylesheet" href="/static/css/site.css">
+</head>
+
+<body>
+
+<main class="main-content">
+
+    <div class="top-bar">
+        <div class="top-bar__content">
+            <span>Подпишитесь и получайте спецпредложения и подборки проверенных отелей</span>
+            <form class="subscribe">
+                <input type="email" placeholder="Ваш email">
+                <button>Подписаться</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__left">
+            <div class="logo">1001<span>ТУР</span></div>
+            <div class="city">📍 Москва</div>
+        </div>
+
+        <nav class="nav">
+            <a href="#">Отели</a>
+            <a href="#">Туры</a>
+            <a href="#">Горящие туры</a>
+            <a href="#">Акции</a>
+            <a href="#">Офисы продаж</a>
+            <a href="#">Подобрать тур</a>
+        </nav>
+
+        <div class="header__right">
+            <div class="messengers">
+                <span>🟢</span>
+                <span>📞</span>
+            </div>
+            <div class="phone">
+                <strong>+7 (495) 725-1001</strong>
+                <small>Заказать звонок</small>
+            </div>
+        </div>
+    </header>
+
+    <!-- COUNTRIES -->
+    <section class="countries">
+        <div class="country">🇪🇬 Египет</div>
+        <div class="country">🇹🇭 Таиланд</div>
+        <div class="country">🇹🇷 Турция</div>
+        <div class="country">🇦🇪 ОАЭ</div>
+        <div class="country">🇨🇺 Куба</div>
+        <div class="country">🇷🇺 Россия</div>
+        <div class="country">🇲🇻 Мальдивы</div>
+        <div class="country">🇻🇪 Венесуэла</div>
+        <div class="country">➕ Все страны</div>
+    </section>
+
+    <div class="cards-container">
+        
+        <div class="card">
+            <div class="card-image"
+                 style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+                <div class="calculator">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M4 2h16v2H4zm0 3h16v2H4zm0 3h16v2H4zm0 3h16v2H4zm0 3h16v2H4z"/>
+                    </svg>
+                    <div class="calculator-text">Рассчитать стоимость путешествия</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image"
+                 style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');"></div>
+            <div class="card-details">
+                <div class="card-title">Rixos Premium Belek 5*</div>
+                <div class="card-location">Турция, БЕЛЕК</div>
+                <div class="card-date">
+                    <span class="icon-calendar">📅</span>
+                    28.02.2026
+                </div>
+                <div class="card-duration">
+                    <span class="icon-moon">🌙</span>
+                    8 дней / 7 ночей
+                </div>
+                <div class="card-price">
+                    <span class="old-price">118 903р.</span>
+                    <span class="new-price">108 094р.</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image"
+                 style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945');"></div>
+            <div class="card-details">
+                <div class="card-title">AKKA Lush Taksim 4*</div>
+                <div class="card-location">Турция, СТАМБУЛ</div>
+                <div class="card-date">
+                    <span class="icon-calendar">📅</span>
+                    20.01.2025
+                </div>
+                <div class="card-duration">
+                    <span class="icon-moon">🌙</span>
+                    6 дней / 5 ночей + 1 ночь в пути
+                </div>
+                <div class="card-price">
+                    <span class="old-price">44 987р.</span>
+                    <span class="new-price">40 898р.</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="container">
+
+        <div class="breadcrumbs">
+            Главная \ Туры в Турцию \ Новогодние туры
+        </div>
+
+        <h1>Туры на Новый год 2026 в Турцию из Москвы</h1>
+
+        <div class="content-grid">
+
+            <aside class="filters">
+                <form method="get" action="/">
+                    <div class="filter">
+                        <h4>Цена</h4>
+
+                        <div class="price-slider">
+                            <div class="price-track" id="priceTrack"></div>
+
+                            <input type="range" id="priceMinRange" min="0" max="3000000" step="1000">
+                            <input type="range" id="priceMaxRange" min="0" max="3000000" step="1000">
+                        </div>
+
+                        <div class="price-values">
+                            <input type="number" id="priceMinInput" name="priceMin" value="0">
+                            —
+                            <input type="number" id="priceMaxInput" name="priceMax" value="3000000">
+                        </div>
+
+                        <button type="submit" class="btn-apply">Применить</button>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Город вылета</h4>
+                        <input type="text" name="city" value="Москва">
+                        <a href="#" class="change-link">Изменить</a>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Курорт</h4>
+                        <ul class="scroll">
+                            <li><label><input type="checkbox" name="resort_стамбул"> Стамбул</label></li>
+                            <li><label><input type="checkbox" name="resort_анталья"> Анталья</label></li>
+                            <li><label><input type="checkbox" name="resort_алания"> Аланья</label></li>
+                            <li><label><input type="checkbox" name="resort_белек"> Белек</label></li>
+                            <li><label><input type="checkbox" name="resort_бодрум"> Бодрум</label></li>
+                            <li><label><input type="checkbox" name="resort_кемер"> Кемер</label></li>
+                            <li><label><input type="checkbox" name="resort_мармарис"> Мармарис</label></li>
+                            <li><label><input type="checkbox" name="resort_сиде"> Сиде</label></li>
+                            <li><label><input type="checkbox" name="resort_аксарай"> Аксарай</label></li>
+                        </ul>
+                        <a href="#" class="show-all">Показать все</a>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Рейтинг отеля</h4>
+                        <label><input type="radio" name="rating" value="excellent"> Отлично</label>
+                        <label><input type="radio" name="rating" value="normal"> Нормально</label>
+                        <label><input type="radio" name="rating" value="bad"> Плохо</label>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Тип отдыха</h4>
+                        <label><input type="checkbox" name="type_пляжные"> Пляжные</label>
+                        <label><input type="checkbox" name="type_горящие"> Горящие</label>
+                        <label><input type="checkbox" name="type_недорогие"> Недорогие туры</label>
+                        <label><input type="checkbox" name="type_новогодние"> Новогодние</label>
+                        <label><input type="checkbox" name="type_дети"> С детьми</label>
+                        <label><input type="checkbox" name="type_горнолыжные"> Горнолыжные</label>
+                        <label><input type="checkbox" name="type_зимние"> Зимние каникулы</label>
+                        <label><input type="checkbox" name="type_премиум"> Премиум туры</label>
+                        <label><input type="checkbox" name="type_свадебные"> Свадебные</label>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Туроператор</h4>
+                        <label><input type="checkbox" name="operator_onetouch"> OneTouch&Travel</label>
+                        <label><input type="checkbox" name="operator_anex"> Anex</label>
+                        <label><input type="checkbox" name="operator_biblio"> Biblio Globus</label>
+                        <label><input type="checkbox" name="operator_coral"> Coral Travel</label>
+                        <label><input type="checkbox" name="operator_ics"> ICS Travel Group</label>
+                        <label><input type="checkbox" name="operator_pegas"> Pegas Touristik</label>
+                        <label><input type="checkbox" name="operator_art"> ART-TOUR</label>
+                        <label><input type="checkbox" name="operator_sunmar"> Sunmar</label>
+                        <label><input type="checkbox" name="operator_fun"> FUN&SUN</label>
+                        <label><input type="checkbox" name="operator_loti"> LOTI</label>
+                        <label><input type="checkbox" name="operator_intourist"> Intourist</label>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Звездность</h4>
+                        <label><input type="radio" name="starsMin" value="low"> 1–2–3 звезды</label>
+                        <label><input type="radio" name="starsMin" value="4"> 4 звезды</label>
+                        <label><input type="radio" name="starsMin" value="5"> 5 звезд</label>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Месяц</h4>
+                        <label><input type="checkbox" name="month_december"> Декабрь</label>
+                        <label><input type="checkbox" name="month_january"> Январь</label>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Дней</h4>
+                        <label><input type="checkbox" name="nights_8"> 8 дней</label>
+                        <label><input type="checkbox" name="nights_9"> 9 дней</label>
+                        <label><input type="checkbox" name="nights_10"> 10 дней</label>
+                        <label><input type="checkbox" name="nights_11"> 11 дней</label>
+                        <label><input type="checkbox" name="nights_12"> 12 дней</label>
+                        <label><input type="checkbox" name="nights_13"> 13 дней</label>
+                        <label><input type="checkbox" name="nights_14_plus"> На 14 дней и больше</label>
+                    </div>
+
+                    <div class="filter">
+                        <h4>Питание</h4>
+                        <label><input type="checkbox" name="meal_1"> Без питания</label>
+                        <label><input type="checkbox" name="meal_2"> Завтрак</label>
+                        <label><input type="checkbox" name="meal_3"> Полупансион</label>
+                        <label><input type="checkbox" name="meal_4"> Все включено</label>
+                        <label><input type="checkbox" name="meal_5"> Ультра все включено</label>
+                    </div>
+
+                    <button type="submit" class="btn-main">Подобрать тур!</button>
+
+                </form>
+            </aside>
+
+            <section class="tour-listings" id="tourList">
+
+                <div class="sort-options">
+                    <span class="sort-label">Сортировать по:</span>
+
+                    <button class="sort-btn active" data-sort="price">
+                        Цене ↑
+                    </button>
+
+                    <button class="sort-btn" data-sort="rating">
+                        Рейтингу ↓
+                    </button>
+
+                    <button class="sort-btn" data-sort="popular">
+                        Популярности ↓
+                    </button>
+                </div>
+
+
+                @foreach tour in Tours
+                <div class="tour-card js-tour">
+
+                    <div class="tour-image">
+                        <img src="@{tour.Image1}" alt="@{tour.Title}">
+
+                        <div class="image-badges">
+                            <span>1 линия</span>
+                            <span>5,8 км до аэропорта</span>
+                        </div>
+
+                        <div class="image-counter">
+                            📷 30
+                        </div>
+                    </div>
+
+                    <div class="tour-center">
+                        <div class="tour-top">
+                            <span class="rating-badge">@{tour.Rating}</span>
+                            <a href="#" class="reviews">177 отзывов</a>
+                        </div>
+
+                        <div class="stars">@{tour.StarsVisual}</div>
+
+                        <a href="/tours/details?id=@{tour.Id}" class="tour-title">@{tour.Title}</a>
+                        <div class="tour-location">Турция, @{tour.City.Name}</div>
+                    </div>
+
+                    <div class="tour-right">
+                        <div class="tour-meal">@{tour.MealType}</div>
+                        <div class="tour-dates">
+                            С @{tour.StartDate} на @{tour.Nights} ночей
+                        </div>
+
+                        <a href="/tours/details?id=@{tour.Id}" class="price-btn">
+                            от @{tour.Price} ₽
+                        </a>
+                    </div>
+
+                </div>
+                @endforeach
+
+                <button id="loadMoreBtn" class="load-more">
+                    Показать ещё туры
+                </button>
+
+                @if HasTours == false
+                <p>По выбранным фильтрам туры не найдены</p>
+                @endif
+
+            </section>
+        </div>
+    </div>
+</main>
+
+<script src="/static/js/filters-state.js"></script>
+<script src="/static/js/price-range.js"></script>
+<script src="/static/js/ajax.js"></script>
+
+</body>
+
+</html>
